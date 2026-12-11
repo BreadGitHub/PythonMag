@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "title": "Изучаем Python",
+    "category": "программирование",
+    "amount": 1200,
+    "completed": false
+  },
+  {
+    "id": 2,
+    "title": "Грокаем алгоритмы",
+    "category": "алгоритмы",
+    "amount": 288,
+    "completed": true
+  },
+  {
+    "id": 3,
+    "title": "Чистый код",
+    "category": "программирование",
+    "amount": 464,
+    "completed": true
+  },
+  {
+    "id": 4,
+    "title": "Совершенный код",
+    "category": "архитектура",
+    "amount": 896,
+    "completed": false
+  }
+]
