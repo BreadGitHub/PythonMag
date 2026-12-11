@@ -18,11 +18,16 @@
 
 Пример работы программы:
 1. Пример работы `positive_input.py`:
+<img width="657" height="148" alt="image" src="https://github.com/user-attachments/assets/e6cfc763-c404-414d-bd63-7d8a6594bcea" />
 
 2. Пример работы `prime_check.py`:
+<img width="654" height="168" alt="image" src="https://github.com/user-attachments/assets/6f945439-1fe4-4db5-a6a7-0d4a396a0f5e" />
 
 3. Пример работы `range_numbers.py`:
+<img width="653" height="181" alt="image" src="https://github.com/user-attachments/assets/7461272e-e49f-4b39-b1fe-04ec9836c42a" />
 
 4. Пример работы `statistics.py`:
+<img width="660" height="184" alt="image" src="https://github.com/user-attachments/assets/b75c3479-80a6-4d54-b825-cdbfa680f5aa" />
 
 5. Пример работы `variant.py`:
+<img width="653" height="149" alt="image" src="https://github.com/user-attachments/assets/9a2d4c62-66b4-4a28-9998-59b5eb47c748" />
