@@ -41,11 +41,16 @@
 
 Пример работы программы:
 1. Пример работы `positions.py`:
+<img width="652" height="94" alt="image" src="https://github.com/user-attachments/assets/b606843c-e585-4080-b39c-db5dd76d250e" />
 
 2. Пример работы `statistics.py`:
+<img width="660" height="151" alt="image" src="https://github.com/user-attachments/assets/9f38ba9d-40bf-422f-b52c-348bf53b219a" />
 
 3. Пример работы `transform.py`:
+<img width="656" height="113" alt="image" src="https://github.com/user-attachments/assets/974e943f-0d31-493f-8ad2-6f50fc96755a" />
 
 4. Пример работы `unuque_order.py`:
+<img width="658" height="97" alt="image" src="https://github.com/user-attachments/assets/b6d02dec-9528-4776-8cb4-eedc609fe45b" />
 
 5. Пример работы `variant.py`:
+<img width="661" height="150" alt="image" src="https://github.com/user-attachments/assets/ab8b394c-99d9-497c-a396-f5b1d5e22c5d" />
