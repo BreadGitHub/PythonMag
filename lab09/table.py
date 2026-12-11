@@ -1,3 +1,4 @@
+# обработку двумерных списков (матриц) без ввода и вывода в консоль
 def row_sums(matrix):
     return [sum(row) for row in matrix]
 
@@ -27,7 +28,7 @@ def diagonal_pattern(size):
         grid.append(current_row)
     return grid
 
-
+# По варианту 2, возвращает новую матрицу той же формы
 def transform(matrix):
     new_matrix = []
     for row in matrix:

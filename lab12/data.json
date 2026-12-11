@@ -26,5 +26,26 @@
     "category": "архитектура",
     "amount": 896,
     "completed": false
+  },
+  {
+    "id": 5,
+    "title": "Книга1",
+    "category": "Хоррор",
+    "amount": 200,
+    "completed": false
+  },
+  {
+    "id": 6,
+    "title": "Книга 2",
+    "category": "Фантастика",
+    "amount": 350,
+    "completed": false
+  },
+  {
+    "id": 7,
+    "title": "фы",
+    "category": "Фанта",
+    "amount": 100,
+    "completed": false
   }
 ]

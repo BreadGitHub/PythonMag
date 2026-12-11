@@ -28,7 +28,7 @@ book_catalog = [
     {"title": "Алгоритмы. Построение и анализ", "category": "алгоритмы", "amount": 2},
     {"title": "Чистый код", "category": "программирование", "amount": 3},
     {"title": "SQL. Сборник рецептов", "category": "базы данных", "amount": 4},
-    {"title": "Грокаем алгоритмы", "category": "алгоритмы", "amount": 6},
+    {"title": "Алгоритмы", "category": "алгоритмы", "amount": 6},
 ]
 catalog_copy = [record.copy() for record in book_catalog]
 

@@ -1,3 +1,4 @@
+from pathlib import Path
 from files_lab import export_matrix_to_csv, read_matrix, selected_sum
 from table import column_sums, row_sums
 
@@ -22,23 +23,24 @@ if __name__ == "__main__":
     valid_size = read_positive_integer()
     print(f"Принято корректное число: {valid_size}")
 
-    input_path = "matrix.txt"
-    report_path = "report.txt"
-    csv_path = "matrix.csv"
+    base_dir = Path(__file__).resolve().parent
+    input_path = base_dir / "matrix.txt"
+    report_path = base_dir / "report.txt"
+    csv_path = base_dir / "matrix.csv"
 
     try:
         matrix = read_matrix(input_path)
     except FileNotFoundError:
-        print(f"Ошибка доступа: файл '{input_path}' не найден.")
+        print(f"Ошибка доступа: файл '{input_path.name}' не найден.")
         raise SystemExit
     except UnicodeDecodeError:
-        print(f"Ошибка кодировки: файл '{input_path}' должен быть в кодировке UTF-8.")
+        print(f"Ошибка кодировки: файл '{input_path.name}' должен быть в кодировке UTF-8.")
         raise SystemExit
     except PermissionError:
-        print(f"Ошибка доступа: нет прав на чтение файла '{input_path}'.")
+        print(f"Ошибка доступа: нет прав на чтение файла '{input_path.name}'.")
         raise SystemExit
     except OSError as error:
-        print(f"Ошибка файловой системы при чтении '{input_path}': {error}")
+        print(f"Ошибка файловой системы при чтении '{input_path.name}': {error}")
         raise SystemExit
     except ValueError as error:
         print(error)
@@ -61,11 +63,10 @@ if __name__ == "__main__":
             report_file.write(report_text)
         export_matrix_to_csv(matrix, csv_path)
     except PermissionError:
-        print(f"Ошибка доступа: нет прав на запись в '{report_path}' или '{csv_path}'.")
+        print(f"Ошибка доступа: нет прав на запись в '{report_path.name}' или '{csv_path.name}'.")
         raise SystemExit
     except OSError as error:
         print(f"Ошибка файловой системы при записи отчёта: {error}")
         raise SystemExit
 
-    print(f"Отчёт успешно записан в '{report_path}', таблица экспортирована в '{csv_path}'.")
-
+    print(f"Отчёт успешно записан в '{report_path.name}', таблица экспортирована в '{csv_path.name}'.")
