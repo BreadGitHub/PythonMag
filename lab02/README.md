@@ -24,8 +24,11 @@
 
 Пример работы программы:
 1. Пример работы `purchase.py`:
+<img width="655" height="111" alt="image" src="https://github.com/user-attachments/assets/f25f39ce-a201-4360-803c-c64b6b9750f9" />
 
 2. Пример работы `time_parts.py`:
+<img width="655" height="75" alt="image" src="https://github.com/user-attachments/assets/358751eb-dc56-43d3-882e-a724311336fc" />
 
 3. Пример работы `variant.py`:
+<img width="654" height="133" alt="image" src="https://github.com/user-attachments/assets/e15605d7-1ca7-4a9a-8ccf-644b4513e7fa" />
 

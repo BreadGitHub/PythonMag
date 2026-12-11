@@ -24,11 +24,16 @@
 
 Пример работы программы:
 1. Пример работы `calculator.py`:
+<img width="650" height="110" alt="image" src="https://github.com/user-attachments/assets/74d7d7c6-1333-44b8-ac21-7b55e19fdaab" />
 
-2. Пример работы `leap_year.py`:
+2. Пример работы `leap_year.py` (попадание в диапазон 1-9999 не вкл):
+<img width="653" height="79" alt="image" src="https://github.com/user-attachments/assets/d2d4a2a5-7618-4202-b034-566773f79f79" />
 
 3. Пример работы `minimum.py`:
+<img width="644" height="113" alt="image" src="https://github.com/user-attachments/assets/5d063ddf-9f2d-4885-a363-e4a55b63a88e" />
 
 4. Пример работы `point.py`:
+<img width="657" height="218" alt="image" src="https://github.com/user-attachments/assets/dc54b004-3c3d-4f40-ad40-517e33d12743" />
 
 5. Пример работы `variant.py`:
+<img width="654" height="96" alt="image" src="https://github.com/user-attachments/assets/3bb5df43-c45a-452c-acc5-5f72fb2b4e9f" />

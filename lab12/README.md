@@ -26,12 +26,21 @@ Python:  v3.13.7
 12. Ошибка при сохранении (проверено при блокировке файла/каталога): сообщение об успехе не выводится, программа остаётся в главном меню и не теряет данные в памяти.
 
 Пример работы программы:
-1. Пример работы `logic.py`:
+1. Пример работы `main.py`:
+1.1 Показать записи:
+   <img width="661" height="245" alt="image" src="https://github.com/user-attachments/assets/a83517db-ffe6-44df-a5dd-7ce27fcfb921" />
+1.2 Добавить запись:
+   <img width="340" height="101" alt="image" src="https://github.com/user-attachments/assets/4c90d26c-e5d9-41ee-844e-b930bf8e58af" />
+1.3 Найти запись:
+   <img width="757" height="117" alt="image" src="https://github.com/user-attachments/assets/7eccfb92-fc52-4341-803c-52a4193beac3" />
+1.4 Изменить статус:
+   <img width="493" height="79" alt="image" src="https://github.com/user-attachments/assets/78ee6c53-0abf-498a-b916-cab1bdc1408c" />
+   <img width="835" height="187" alt="image" src="https://github.com/user-attachments/assets/c1c14103-193c-416c-95c0-68a7880cb51a" />
+1.5 Удалить запись:
+   <img width="488" height="82" alt="image" src="https://github.com/user-attachments/assets/7707d077-6c5d-4576-9db1-55013a530987" />
+   <img width="838" height="174" alt="image" src="https://github.com/user-attachments/assets/38921b27-0f41-4663-b9e2-86e4cad6be82" />
+1.6 Показать статистику:
+   <img width="261" height="232" alt="image" src="https://github.com/user-attachments/assets/8f4fd61e-11d7-408c-b24f-e87ee188af9d" />
+1.7 Сохранить данные (сохраняет в JSON):
+  <img width="315" height="423" alt="image" src="https://github.com/user-attachments/assets/5a067a02-85b5-49c5-8e3c-b6db68dd2bcb" />
 
-2. Пример работы `main.py`:
-
-3. Пример работы `storage.py`:
-
-4. Пример работы `test_logic.py`:
-
-5. Пример работы `test_storage.py`:

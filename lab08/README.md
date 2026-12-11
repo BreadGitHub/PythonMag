@@ -20,8 +20,8 @@
 
 
 Пример работы программы:
-1. Пример работы `collections_lab.py`:
+1. Пример работы `collections_lab.py` (текст снизу это пример работы функций из работ 2 и 3:
+<img width="655" height="223" alt="image" src="https://github.com/user-attachments/assets/ce142435-ef09-4433-bf1b-9245b5196f33" />
 
-2. Пример работы `test_collections.py`:
-
-3. Пример работы `variant.py`:
+2. Пример работы `variant.py`:
+<img width="658" height="204" alt="image" src="https://github.com/user-attachments/assets/be2e8e26-2a6e-4b0e-9c4f-a3d707d4bfc3" />

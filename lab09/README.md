@@ -37,12 +37,11 @@
 3. `python main.py`: программа корректно отловила строку неверной длины при вводе, вывела суммы строк `[6, 15]` и столбцов `[5, 7, 9]`, заменила положительные числа на `1` и построила диагональный узор размера `3`.
 
 Пример работы программы:
-1. Пример работы `main.py`:
+1. Пример работы `main.py`(индивидуальное задание: transform возвращает новую матрицу той же формы):
+<img width="655" height="458" alt="image" src="https://github.com/user-attachments/assets/cb92213a-e265-4c83-93f0-968c10809832" />
 
-2. Пример работы `recursion_example.py`:
+2. Пример работы `recursion_example.py`(проверяет совпадение рекурсивного и итеративного вычисления факториала):
+<img width="660" height="98" alt="image" src="https://github.com/user-attachments/assets/98092f7e-af4c-4b89-b071-94fc8d420420" />
 
-3. Пример работы `table.py`:
-
-4. Пример работы `test_table.py`:
-
-5. Пример работы `variant.py`:
+3. Пример работы `test_table.py`:
+<img width="655" height="83" alt="image" src="https://github.com/user-attachments/assets/df339539-00c4-4dbf-895e-f4b9139a2e9d" />
