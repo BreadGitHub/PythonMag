@@ -24,10 +24,11 @@
    - При пустом вводе списка чисел будет выведено `Среднее: Нет данных` и `Числа меньше порога 2: []`.
 
 Пример работы программы:
-1. Пример работы `functions.py`:
+1. Пример работы `main.py`:
+<img width="657" height="223" alt="image" src="https://github.com/user-attachments/assets/3105d704-727f-4472-9941-2d55c04f12db" />
 
-2. Пример работы `main.py`:
+2. Пример работы `test_functions.py`:
+<img width="660" height="115" alt="image" src="https://github.com/user-attachments/assets/ea8b04c1-f38e-4707-9dde-7c49916f09ec" />
 
-3. Пример работы `test_functions.py`:
-
-4. Пример работы `variant.py`:
+3. Пример работы `variant.py`(там где неотрицательный порог):
+<img width="657" height="223" alt="image" src="https://github.com/user-attachments/assets/3105d704-727f-4472-9941-2d55c04f12db" />
