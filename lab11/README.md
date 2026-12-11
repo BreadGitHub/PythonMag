@@ -24,12 +24,12 @@
 3. `python fetch_profile.py`: оба режима меню выводят профиль через единую функцию `display_profile`; при выборе локального источника отображаются учебные локальные данные (`demo`, `ID: 1`, `Имя: None`).
 
 Пример работы программы:
-1. Пример работы `analysis.py`:
+1. Пример работы `fetch_profile.py`:
+<img width="656" height="241" alt="image" src="https://github.com/user-attachments/assets/d54ae9c4-e751-47d6-adea-d7779bf880f4" />
 
-2. Пример работы `fetch_profile.py`:
+2. Пример работы `main.py`:
+<img width="656" height="205" alt="image" src="https://github.com/user-attachments/assets/0e1eed82-da94-4c74-9775-07b4004eca9a" />
+Результат:
 
-3. Пример работы `main.py`:
-
-4. Пример работы `test_analysis.py`:
-
-5. Пример работы `variant.py`:
+3. Результат по варианту:
+<img width="166" height="300" alt="image" src="https://github.com/user-attachments/assets/b2ea6110-a054-4c86-8cf1-bbefd9d872d0" />
