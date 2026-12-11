@@ -108,7 +108,7 @@ def main():
             category = read_non_empty_text("Введите категорию книги: ")
             amount = read_non_negative_int("Введите количество страниц (>= 0): ")
             created = add_record(records, title, category, amount)
-            print(f"Добавлена книга с ID {created['id']}: «{created['title']}».")
+            print(f"Добавлена книга с ID {created['id']}: '{created['title']}'.")
 
         elif choice == "3":
             query = input("Введите подстроку для поиска по названию: ").strip()
@@ -184,7 +184,7 @@ def main():
                 if answer == "нет":
                     print("Работа завершена без сохранения.")
                     return
-                print("Ошибка: введите «да» или «нет».")
+                print("Ошибка: введите 'да' или 'нет'.")
 
         else:
             print("Неизвестная команда. Выберите номер от 1 до 8.")
